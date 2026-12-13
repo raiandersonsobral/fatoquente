@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raiandersonsobral.github.io/fatoquente/sitemap.xml
