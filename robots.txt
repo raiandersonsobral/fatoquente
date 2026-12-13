@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://fatoquentenoticias.sevenxbrazil.com.br/sitemap.xml
+Sitemap: https://fatoquentenoticias.sevenxbrazil.com.br/news-sitemap.xml
